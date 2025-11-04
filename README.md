@@ -85,14 +85,14 @@ jupyter notebook notebook.ipynb
 
 ```
 .
-├── notebook.ipynb          # Main analysis notebook
-├── download_data.py        # Script to download datasets
-├── requirements.txt        # Python dependencies
-├── data/                   # Dataset files (created by download_data.py)
+├── notebook.ipynb              # Main analysis notebook
+├── requirements.txt            # Python dependencies
+├── data/                       # Dataset files (created by download_data.py)
+│   ├── download_data.py        # Script to download datasets
 │   ├── telecom_demographics.csv
 │   └── telecom_usage.csv
-├── README.md              # Project documentation
-└── assets/                # Additional resources
+├── README.md                   # Project documentation
+└── assets/                     # Additional resources
 ```
 
 ## Results Interpretation
