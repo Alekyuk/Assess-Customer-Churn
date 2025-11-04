@@ -15,10 +15,12 @@ The Indian telecommunications industry is highly competitive, with frequent cust
 
 ## Dataset
 
-The analysis uses two datasets:
+The analysis uses two datasets from [Kaggle](https://www.kaggle.com/datasets/abdelazizsami/assessing-customer-churn-using-machine-learning):
 
 - **Demographics**: Customer information including telecom partner, gender, state, city, and registration details
 - **Usage**: Call and data usage patterns
+
+The datasets are automatically downloaded using the provided script.
 
 ## Methodology
 
@@ -65,6 +67,11 @@ cd telecom-churn-prediction
 pip install -r requirements.txt
 ```
 
+3. Download the datasets:
+```bash
+python download_data.py
+```
+
 ## Usage
 
 1. Open the Jupyter notebook:
@@ -79,11 +86,13 @@ jupyter notebook notebook.ipynb
 ```
 .
 ├── notebook.ipynb          # Main analysis notebook
+├── download_data.py        # Script to download datasets
 ├── requirements.txt        # Python dependencies
-├── data/                   # Dataset files
+├── data/                   # Dataset files (created by download_data.py)
 │   ├── telecom_demographics.csv
 │   └── telecom_usage.csv
-└── README.md              # Project documentation
+├── README.md              # Project documentation
+└── assets/                # Additional resources
 ```
 
 ## Results Interpretation
