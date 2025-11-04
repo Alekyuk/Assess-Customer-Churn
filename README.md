@@ -83,8 +83,7 @@ jupyter notebook notebook.ipynb
 ├── data/                   # Dataset files
 │   ├── telecom_demographics.csv
 │   └── telecom_usage.csv
-├── README.md              # Project documentation
-└── assets/                # Additional resources
+└── README.md              # Project documentation
 ```
 
 ## Results Interpretation
